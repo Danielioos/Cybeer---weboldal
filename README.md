@@ -1,1 +1,1 @@
-# cybeer
+cybeer.hu
